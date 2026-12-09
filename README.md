@@ -7,9 +7,9 @@ React / TypeScript を中心に、「実際に使われる」Webアプリを作�
 
 ### さくら席
 
-劇団の実公演（451席）で実際に使われている、スマートフォン座席予約システムです。ゾーン予約・QR受付・当日の自動座席割り当てに対応しています。
+劇団公演向けのスマートフォン座席予約システムです（共同開発／担当：仕様設計・フロントエンド開発）。2027年5月公演に向けて開発中（予約受付は開始前）で、ゾーン予約・QR受付・当日の自動座席割り当てに対応する予定です。なお、451席は会場定員です。
 
-- Live: https://sakura-seats.pages.dev/
+- 公開リンク（旧サイト）: https://sakura-seats.pages.dev/
 - Repo: https://github.com/tanaka-teams/sakura-seats
 
 ### 席次まるっと
@@ -28,4 +28,3 @@ React / TypeScript を中心に、「実際に使われる」Webアプリを作�
 ## リンク
 
 - ポートフォリオ: https://yuki-tanaka-portfolio.tanakaty.workers.dev/
-- GitHub: https://github.com/TYTanaka
