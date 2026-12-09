@@ -19,12 +19,11 @@ React / TypeScript を中心に、「実際に使われる」Webアプリを作�
 - Live: https://tytanaka.github.io/sekiji-marutto/
 - Repo: https://github.com/TYTanaka/sekiji-marutto
 
-### みつもりまるっと
+### 星の塔
 
-式場の見積もりを9つの共通カテゴリに揃えて比較し、最終的な総額の範囲まで予測する結婚式見積もりWebアプリです。
+UnityとC#で制作した探索RPGです。全編プレイ可能なベータ版を公開中です。
 
-- Live: https://tytanaka.github.io/mitsumori-marutto/
-- Repo: https://github.com/TYTanaka/mitsumori-marutto
+- Repo: https://github.com/TYTanaka/tower-adventure
 
 ## 技術スタック
 
