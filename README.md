@@ -19,12 +19,6 @@ React / TypeScript を中心に、「実際に使われる」Webアプリを作�
 - Live: https://tytanaka.github.io/sekiji-marutto/
 - Repo: https://github.com/TYTanaka/sekiji-marutto
 
-### 星の塔
-
-UnityとC#で制作した探索RPGです。全編プレイ可能なベータ版を公開中です。
-
-- Repo: https://github.com/TYTanaka/tower-adventure
-
 ## 技術スタック
 
 - フロントエンド: React / TypeScript / Next.js / Vite / Astro
